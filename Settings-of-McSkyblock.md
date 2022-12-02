@@ -1,12 +1,9 @@
 # Configuration
 
 ```
-preset: "Classic"   - A classic skyblock experience, just a starting island and a tree with no generated structures (the bounding boxes still generate). 
-                      All items are obtainable in this mode.
-        "Hybrid"    - You start on a fairly large island, a tree and several different structures generate in the world. Some recipes are disabled compared 
-                      to other modes, however all items are still obtainable making use of structures.
-        "One Block" - Similar to the classic experience, except you start on a single block with no tree. Snow is the key to progressing in this mode. All 
-                      items are obtainable.
+preset: "Classic"   - A classic skyblock experience, just a starting island and a tree with no generated structures (the bounding boxes still generate). All items are obtainable in this mode.
+        "Hybrid"    - You start on a fairly large island, a tree and several different structures generate in the world. Some recipes are disabled compared to other modes, however all items are still obtainable making use of structures.
+        "One Block" - Similar to the classic experience, except you start on a single block with no tree. Snow is the key to progressing in this mode. All items are obtainable.
         "Custom"    - Way the way you want! However, note that disabling certain configuration options may stop you from being able to get those items.
 
 achievementsEnabled: [true / false] - Enable skyblock-specific achievements
@@ -70,8 +67,7 @@ CONDITIONAL_CREEPER_DISCS [true / false] - Creepers give conditional discs? (ske
 WANDERING_TRADER_SPONGE           [true / false] - Wandering Traders give Sponges? (3 emeralds for 1, 8 uses - common)
 WANDERING_TRADER_GLOW_LICHEN      [true / false] - Wandering Traders give Glow Lichen? (3 emeralds for 1, 8 uses - common)
 WANDERING_TRADER_LAVA_BUCKET      [true / false] - Wandering Traders give Glow Berries?(3 emeralds for 1, 8 uses - common)
-WANDERING_TRADER_GLOW_BERRIES     [true / false] - Wandering Traders give Two-Tall Flowers? - including tall grass and large fern (5 emeralds for 1, 1 
-                                                   use - rare)
+WANDERING_TRADER_GLOW_BERRIES     [true / false] - Wandering Traders give Two-Tall Flowers? - including tall grass and large fern (5 emeralds for 1, 1 use - rare)
 WANDERING_TRADER_CHORUS_FLOWER    [true / false] - Wandering Traders give Lava Buckets? (5 emeralds for 1, 4 uses - rare)
 WANDERING_TRADER_TWO_TALL_FLOWERS [true / false] - Wandering Traders give Chorus Flowers? (6 emeralds for 1, 6 uses - rare)
 MASON_DEEPSLATE                   [true / false] - Masons give Cobbled Deepslate? (Lv3 - 1 emerald for 16, 16 uses)
