@@ -1,4 +1,4 @@
-Sub islands can be configured using the **mcskyblock-biomes.json** file in v3.1.3+. This should support biomes and blocks added to the Fabric/Forge registries - provided that the mods that add those are higher in the loadorder than this mod. The format of the JSON file is as follows:
+Sub islands can be configured using the **mcskyblock-biomes.json** file in v3.1.3+. This should support modded biomes and blocks added to the Fabric/Forge registries - provided that the mods that add those are higher in the loadorder than this mod. The format of the JSON file is as follows:
 
 ```
 [
