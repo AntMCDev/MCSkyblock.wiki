@@ -27,3 +27,11 @@ SUB_ISLAND_DISTANCE:   [x >= 32]      - The distance at which player islands / b
 SUB_ISLAND_RADIUS:     [1 >= x >= 7]  - Radius of biome islands?
 SUB_ISLAND_DEPTH:      [1 >= x >= 5]  - Depth of biome islands?
 ```
+
+## Structures
+```
+GEN_ANCIENT_CITY
+GEN_BASTION_REMNANT
+GEN_BURIED_TREASURE
+
+```
