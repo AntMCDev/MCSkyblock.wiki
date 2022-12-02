@@ -14,15 +14,15 @@ achievementsEnabled: [true / false] - Enable skyblock-specific achievements
 
 ## World Generation
 ```
-IS_OVERWORLD_SKYBLOCK: [true / false]   - Generate Overworld as a void?
-IS_NETHER_SKYBLOCK:    [true / false]   - Generate Nether as a void?
-IS_END_SKYBLOCK:       [true / false]   - Generate End as a void?
-GENERATE_MAIN_ISLAND:  [true / false]   - Generate player islands?
+IS_OVERWORLD_SKYBLOCK: [true / false] - Generate Overworld as a void?
+IS_NETHER_SKYBLOCK:    [true / false] - Generate Nether as a void?
+IS_END_SKYBLOCK:       [true / false] - Generate End as a void?
+GENERATE_MAIN_ISLAND:  [true / false] - Generate player islands?
 MAIN_ISLAND_RADIUS:    [1 >= x >= 10] - Circle-based radius of player islands?
 MAIN_ISLAND_DEPTH:     [1 >= x >= 5]  - Depth of player islands (radius tapers of at a rate of radius--)?
-MAIN_ISLAND_TREE:      [true / false]   - Generate a tree on player islands?
+MAIN_ISLAND_TREE:      [true / false] - Generate a tree on player islands?
 MAIN_ISLAND_COUNT:     [integer]      - Max player island count (collision may prevent this many from actually spawning)
-GENERATE_SUB_ISLANDS:  [true / false]   - Generate biome islands?
+GENERATE_SUB_ISLANDS:  [true / false] - Generate biome islands?
 SUB_ISLAND_DISTANCE:   [x >= 32]      - The distance at which player islands / biome islands spawn?
 SUB_ISLAND_RADIUS:     [1 >= x >= 7]  - Radius of biome islands?
 SUB_ISLAND_DEPTH:      [1 >= x >= 5]  - Depth of biome islands?
@@ -63,4 +63,25 @@ TROPICAL_FISH_CORAL       [true / false] - Tropical Fish drop Coral? (70% chance
 BRUTE_ANCIENT_DEBRIS      [true / false] - Piglin Brutes drop Ancient Debris? (player kill - 5% with a 5% looting boost)
 FISHING_COCOA_BEANS       [true / false] - Fishing in the Jungle give Cocoa Beans? (weight: 10)
 CONDITIONAL_CREEPER_DISCS [true / false] - Creepers give conditional discs? (skeleton kill in nether: pigstep, in stronghold: otherworld, in ancient city: disc 5 fragment - same odds as other discs)
+```
+
+## Trading
+```
+WANDERING_TRADER_SPONGE           [true / false] - Wandering Traders give Sponges? (3 emeralds for 1, 8 uses - common)
+WANDERING_TRADER_GLOW_LICHEN      [true / false] - Wandering Traders give Glow Lichen? (3 emeralds for 1, 8 uses - common)
+WANDERING_TRADER_LAVA_BUCKET      [true / false] - Wandering Traders give Glow Berries?(3 emeralds for 1, 8 uses - common)
+WANDERING_TRADER_GLOW_BERRIES     [true / false] - Wandering Traders give Two-Tall Flowers? - including tall grass and large fern (5 emeralds for 1, 1 
+                                                   use - rare)
+WANDERING_TRADER_CHORUS_FLOWER    [true / false] - Wandering Traders give Lava Buckets? (5 emeralds for 1, 4 uses - rare)
+WANDERING_TRADER_TWO_TALL_FLOWERS [true / false] - Wandering Traders give Chorus Flowers? (6 emeralds for 1, 6 uses - rare)
+MASON_DEEPSLATE                   [true / false] - Masons give Cobbled Deepslate? (Lv3 - 1 emerald for 16, 16 uses)
+MASON_TUFF                        [true / false] - Masons give Tuff? (Lv3 - 1 emerald for 16, 16 uses)
+MASON_CALCITE                     [true / false] - Masons give Calcite? (Lv3 - 1 emerald for 16, 16 uses)
+CLERIC_SHULKER_SHELL              [true / false] - Clerics give Shulker Shells? (Lv5 - 20 emeralds for 2, 3 uses)
+CLERIC_ECHO_SHARD                 [true / false] - Clerics give Echo Shards? (Lv5 - 2 emeralds for 1, 3 uses)
+CARTOGRAPHER_SNOUT_BANNER         [true / false] - Cartographers give Snout Banners? (Lv5 - 8 emeralds for 1, 12 uses)
+PIGLIN_WEEPING_VINES              [true / false] - Piglins give Weeping Vines? (8-16, weight: 20)
+PIGLIN_NYLIUM                     [true / false] - Piglins give Nylium? (4-8, weight: 20)
+HOTV_CLERIC_BUDDING_AMETHYST      [true / false] - Clerics give Budding Amethyst with Hero of the Village buff?
+HOTV_CLERIC_DIAMOND               [true / false] - Clerics give Diamonds with Hero of the Village buff?
 ```
