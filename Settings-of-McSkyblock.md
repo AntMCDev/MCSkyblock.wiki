@@ -81,3 +81,28 @@ PIGLIN_NYLIUM                     [true / false] - Piglins give Nylium? (4-8, we
 HOTV_CLERIC_BUDDING_AMETHYST      [true / false] - Clerics give Budding Amethyst with Hero of the Village buff?
 HOTV_CLERIC_DIAMOND               [true / false] - Clerics give Diamonds with Hero of the Village buff?
 ```
+
+## Spawning
+```
+STOP_BAT_SPAWNS           [true / false] - Stop bats from spawning?
+SAPLINGS_DIE_ON_SAND      [true / false] - Saplings periodically die and turn into dead bushes on sand?
+ENDERMITES_SPAWN_ENDSTONE [true / false] - Endermites behave like silverfish, but turn blocks into end stone?
+SPAWN_PIGLIN_BRUTES       [true / false] - Piglin brutes spawn naturally within the bounds of a bastion?
+```
+
+## Crafting
+```
+CORAL_BLOCKS             [true / false] - Craft Coral Blocks with 4 Coral?
+KELP                     [true / false] - Craft Kelp with 4 Sea Grass?
+NETHERRACK               [true / false] - Craft Netherrack with 4 Weeping Vines?
+SPORE_BLOSSOM            [true / false] - Craft Spore Blossom (moss block (M), flowering azalea (F) - [" M ","MFM", " M "])?
+BUNDLE                   [true / false] - Craft Bundle (rabbit hide (R), string (S) - ["SRS","R R", "RRR"])?
+HEART_OF_THE_SEA         [true / false] - Craft Heart of the Sea (sea lantern (L), dark prismarine (P), nether start (S) - ["LPL","PSP","LPL"])?
+END_PORTAL_FRAME         [true / false] - Craft End Portal Frame (obsidian (O), nether star (N), end stone (E), sculk catalyst (S), ender eye (I) - ["ISI","ENE", "EOE"])?
+RED_SAND                 [true / false] - Craft Red Sand (sand (S), red dye (R) - ["SSS","SRS", "SSS"])?
+COBWEB                   [true / false] - Craft Cobweb (string (S), honeycomb block (H) - ["HSH","SHS", "HSH"])?
+MYCELIUM                 [true / false] - Craft Mycelium (red mushroom (R), brown mushroom (B), dirt (D) - ["RBR","BDB", "RBR"])?
+GRASS_BLOCK              [true / false] - Craft Grass Block (leaves (L), dirt (D) - ["LLL","LDL", "LLL"])?
+ANCIENT_CITY_SWIFT_SNEAK [true / false] - Chance to enchant swift sneak in the ancient city?
+CRAFTABLE_ORES           [true / false] - Are ore blocks craftable (ingot block surrounded by 8 stone/deepslate)?
+```
