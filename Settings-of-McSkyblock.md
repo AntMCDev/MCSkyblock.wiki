@@ -30,9 +30,24 @@ SUB_ISLAND_DEPTH:      [1 >= x >= 5]  - Depth of biome islands?
 
 ## Structures
 ```
-GEN_ANCIENT_CITY
-GEN_BASTION_REMNANT
-GEN_BURIED_TREASURE
-GEN_DESERT_PYRAMID
-GEN_END_CITY
+GEN_ANCIENT_CITY     [true/false]    - Should ancient cities spawn?
+GEN_BASTION_REMNANT  [true/false]    - Should bastions spawn?
+GEN_BURIED_TREASURE  [true/false]    - Should buried treasure spawn?
+GEN_DESERT_PYRAMID   [true/false]    - Should desert pyramids spawn?
+GEN_END_CITY         [true/false]    - Should end cities spawn?
+GEN_FORTRESS         [true/false]    - Should nether fortresses spawn?
+GEN_IGLOO            [true/false]    - Should igloos spawn?
+GEN_JUNGLE_TEMPLE    [true/false]    - Should jungle temples spawn?
+GEN_MINESHAFT        [true/false]    - Should mineshafts spawn?
+GEN_NETHER_FOSSIL    [true/false]    - Should nether fossils spawn?
+GEN_OCEAN_MONUMENT   [true/false]    - Should ocean monuments spawn?
+GEN_OCEAN_RUIN       [true/false]    - Should ocean ruins spawn?
+GEN_PILLAGER_OUTPOST [true/false]    - Should pillager outposts spawn?
+GEN_RUINED_PORTAL    [true/false]    - Should ruined portals spawn?
+GEN_SHIPWRECK        [true/false]    - Should shipwrecks spawn?
+GEN_STRONGHOLD       [true/false]    - Should strongholds spawn?
+GEN_SWAMP_HUT        [true/false]    - Should swamp huts spawn?
+GEN_VILLAGE          [true/false]    - Should villages spawn?
+GEN_WOODLAND_MANSION [true/false]    - Should woodland mansions spawn?
+GEODE_WEIGHT         [0 <= x <= 100] - Geode spawn weighting?
 ```
