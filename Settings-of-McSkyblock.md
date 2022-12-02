@@ -51,3 +51,9 @@ GEN_VILLAGE          [true/false]    - Should villages spawn?
 GEN_WOODLAND_MANSION [true/false]    - Should woodland mansions spawn?
 GEODE_WEIGHT         [0 <= x <= 100] - Geode spawn weighting?
 ```
+
+## Drops
+```
+PHANTOM_ELYTRA
+ENDER_DRAGON_HEAD
+```
