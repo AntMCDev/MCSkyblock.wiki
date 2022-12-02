@@ -1,6 +1,6 @@
 Sub islands can be configured using the **mcskyblock-biomes.json** file in v3.1.3+. The format of the JSON file is as follows:
 
-```json
+```
 [
   {
     "biome": "minecraft:plains",
