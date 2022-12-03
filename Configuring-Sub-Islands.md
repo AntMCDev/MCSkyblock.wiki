@@ -3,7 +3,7 @@ This should support modded biomes and blocks added to the Fabric/Forge registrie
 
 ## Example format
 ### Biome config file
-```
+```json
 [
   {
     "biome": "minecraft:plains",
