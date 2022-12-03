@@ -21,7 +21,6 @@ MAIN_ISLAND_DEPTH:     [1 >= x >= 5]  - Depth of player islands (radius tapers o
 MAIN_ISLAND_DISTANCE:  [x >= 32]      - The distance at which player islands / biome islands spawn?
 MAIN_ISLAND_TREE:      [true / false] - Generate a tree on player islands?
 MAIN_ISLAND_COUNT:     [integer]      - Max player island count (collision may prevent this many from actually spawning)
-MAIN_ISLAND_CHEST:     [true / false] - Should player islands generate with a chest?
 GENERATE_SUB_ISLANDS:  [true / false] - Generate biome islands?
 SUB_ISLAND_DISTANCE:   [x >= 32]      - The distance at which player islands / biome islands spawn?
 SUB_ISLAND_RADIUS:     [1 >= x >= 7]  - Radius of biome islands?
