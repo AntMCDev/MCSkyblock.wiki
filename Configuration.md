@@ -17,6 +17,7 @@ IS_END_SKYBLOCK:       [true / false] - Generate End as a void?
 GENERATE_MAIN_ISLAND:  [true / false] - Generate player islands?
 MAIN_ISLAND_RADIUS:    [1 >= x >= 10] - Circle-based radius of player islands?
 MAIN_ISLAND_DEPTH:     [1 >= x >= 5]  - Depth of player islands (radius tapers of at a rate of radius--)?
+MAIN_ISLAND_DISTANCE:  [x >= 32]      - The distance at which player islands / biome islands spawn?
 MAIN_ISLAND_TREE:      [true / false] - Generate a tree on player islands?
 MAIN_ISLAND_COUNT:     [integer]      - Max player island count (collision may prevent this many from actually spawning)
 GENERATE_SUB_ISLANDS:  [true / false] - Generate biome islands?
