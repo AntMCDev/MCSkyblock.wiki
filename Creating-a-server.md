@@ -8,9 +8,9 @@
 1. Download the the Fabric installer: [https://fabricmc.net/use/installer/](https://fabricmc.net/use/installer/)
 2. Run the installer, choosing "Server" > "Install". It's usually a good idea to install into a sub-directory (e.g. /fabric_server)
 3. Drop this mod's JAR file into the /mods folder in the installation directory, along with it's dependencies:
-[https://www.curseforge.com/minecraft/mc-mods/fabric-api](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
-[https://www.curseforge.com/minecraft/mc-mods/cloth-config](https://www.curseforge.com/minecraft/mc-mods/cloth-config)
-(Optional) [https://www.curseforge.com/minecraft/mc-mods/modmenu](https://www.curseforge.com/minecraft/mc-mods/modmenu)
+- [https://www.curseforge.com/minecraft/mc-mods/fabric-api](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+- (Optional) [https://www.curseforge.com/minecraft/mc-mods/cloth-config](https://www.curseforge.com/minecraft/mc-mods/cloth-config)
+- (Optional) [https://www.curseforge.com/minecraft/mc-mods/modmenu](https://www.curseforge.com/minecraft/mc-mods/modmenu)
 
 # General
 4. Run the server for the first time, and it will generate a **eula.txt** file that you will need to agree to under the installation directory. Open that file and set eula=true.
