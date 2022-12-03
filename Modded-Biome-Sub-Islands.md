@@ -5,7 +5,7 @@ Please see [Configuring-Sub-Islands](https://github.com/AntMCDev/MCSkyblock/wiki
 By default there should be a file called **/config/mcskyblock/biomes/vanilla.json**, feel free to edit this file to your liking.
 
 ## Oh the biomes you go example 
-Create a new file in **/config/mcskyblock/biomes/** called **byg.json** and add the custom blocks you want to have generate for any biomes. Below is an example of adding one of the custom biomes from _Oh The Biomes You Go_:
+Create a new file in **/config/mcskyblock/biomes/** called **byg.json** and add the blocks you want to have generate for any biomes (including modded blocks). Below is an example of adding one of the custom biomes from _Oh The Biomes You Go_:
 
 ```json
 [
