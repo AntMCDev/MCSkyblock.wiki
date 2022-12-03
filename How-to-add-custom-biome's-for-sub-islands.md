@@ -1,15 +1,5 @@
 ## Sub Island Configuration
-On the load of mcskyblock, it looks in mincrafts directory -> ```config/mcskyblock/biomes``` for a biomes json configuration file. 
-
-Below is a list of all the options that you can use to alter the islands and how they are setup.
-
-**biome:(mandatory)** The name of the biome for the island.
-
-**base:(mandatory)**  This is the base block of the island. Most the time this is "mincraft:grass_block".
-
-**fluid:(optional)** A type of fluid that you would like to pool the island with. example: "mincraft:water"
-
-**accessory(optional)**:  The top center block of the island. This is used for saplings and other misc blocks. example:  "minecraft:oak_sapling" 
+please see [Configuring-Sub-Islands](https://github.com/AntMCDev/MCSkyblock/wiki/Configuring-Sub-Islands) for a deeper understanding of the sub island configuration.
 
 ## Alter vanilla islands 
 
