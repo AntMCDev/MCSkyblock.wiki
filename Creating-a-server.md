@@ -1,7 +1,8 @@
 # Forge
 1. Download the version of the Forge installer that you want to run this mod for: [https://files.minecraftforge.net/net/minecraftforge/forge/](https://files.minecraftforge.net/net/minecraftforge/forge/)
 2. Run the JAR, choosing "Install Server". It's usually a good idea to install into a sub-directory (e.g. /forge_server)
-3. Drop this mod's JAR file into the /mods folder in the installation directory, along with it's dependency of Cloth Config (make sure to use the Forge version): [https://www.curseforge.com/minecraft/mc-mods/cloth-config](https://www.curseforge.com/minecraft/mc-mods/cloth-config)
+3. Drop this mod's JAR file into the /mods folder in the installation directory, along with it's dependency of Cloth Config (make sure to use the Forge version):
+- (Optional) [https://www.curseforge.com/minecraft/mc-mods/cloth-config](https://www.curseforge.com/minecraft/mc-mods/cloth-config)
 
 
 # Fabric
