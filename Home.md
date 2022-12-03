@@ -3,6 +3,6 @@
 #### [Configuration](https://github.com/AntMCDev/MCSkyblock/wiki/Configuration)
 #### [Configuring of Sub Islands](https://github.com/AntMCDev/MCSkyblock/wiki/Configuring-Sub-Islands)
 #### [Modded Sub Islands](https://github.com/AntMCDev/MCSkyblock/wiki/Modded-Biome-Sub-Islands)
-#### [Creating-a-server](https://github.com/AntMCDev/MCSkyblock/wiki/Creating-a-server)
+#### [Creating a Server](https://github.com/AntMCDev/MCSkyblock/wiki/Creating-a-server)
 #### [Update World from a Dr-Trogs World](https://github.com/AntMCDev/MCSkyblock/wiki/Update-map-from-Dr-Trogs-Skyblock)
 
