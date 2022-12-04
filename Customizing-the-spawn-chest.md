@@ -14,7 +14,6 @@ Each json object has the following options.
 Make sure that the MAIN_ISLAND_CHEST setting under worldGen in the main config is set to true.
 
 ## Default Settings
-Below is the default settings when the _MAIN_ISLAND_CHEST_ is set to true.
 ```json
 [
   {
