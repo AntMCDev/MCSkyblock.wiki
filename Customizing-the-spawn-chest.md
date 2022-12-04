@@ -1,6 +1,6 @@
 ## Customizing the spawn chest.
 
-MCSkyblock comes with the option to generate a chest at the main island(_MAIN_ISLAND_CHEST_). One can customize the contents of the chest to there liking. The json file to do such is located **/config/mcskyblock/loot/spawn_loot.json**
+MCSkyblock comes with the option to generate a chest at player islands on their first generation (_MAIN_ISLAND_CHEST_ under the _worldGen_ section). One can customize the contents of the chest to their liking. The json file to do so is located in **/config/mcskyblock/loot/spawn_loot.json**
 
 Each json object has the following options.
 
@@ -9,9 +9,6 @@ Each json object has the following options.
 **count:** The amount of the _item_ that you would like to spawn in the chest.
 
 **pos:** Indicates which slot in the chest the item or items should be placed. The minimum number is 0 while the max slot is 26. Please do not add multi items to the same pos.
-
-### General Config
-Make sure that the MAIN_ISLAND_CHEST setting under worldGen in the main config is set to true.
 
 ## Default Settings
 ```json
