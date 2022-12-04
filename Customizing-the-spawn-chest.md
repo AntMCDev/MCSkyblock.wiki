@@ -8,8 +8,10 @@ Each json object has the following options.
 
 **count:** The amount of the _item_ that you would like to spawn in the chest.
 
-**pos:** Indicates which slot in the chest the item or items should be placed. The minimum number is 0 while the max slot is 26. Please do not add multi items to the same pos.     
+**pos:** Indicates which slot in the chest the item or items should be placed. The minimum number is 0 while the max slot is 26. Please do not add multi items to the same pos.
 
+### General Config
+Make sure that the MAIN_ISLAND_CHEST setting under worldGen in the main config is set to true.
 
 ## Default Settings
 Below is the default settings when the _MAIN_ISLAND_CHEST_ is set to true.
