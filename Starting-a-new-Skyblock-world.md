@@ -12,6 +12,7 @@ Choose one of the following methods for updating the mod configuration.
 ## [Option 1] Cloth Config
 Under the mod configuration menu, choose MC Skyblock and adjust the configuration options to suit your playstyle. We recommend starting with one of the presets (Classic / Hybrid / OneBlock). Most of these changes will automatically be applied when saving, but certain ones that are applied on startup may require a client restart - so we recommend doing so before creating the world.
 
+Example Cloth Config preset (One Block)
 [https://media.forgecdn.net/attachments/549/438/example4.png](https://media.forgecdn.net/attachments/549/438/example4.png)
 
 ## [Option 2] Raw JSON
