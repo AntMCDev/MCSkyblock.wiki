@@ -19,7 +19,8 @@ Under the mod configuration menu, choose MC Skyblock and adjust the configuratio
 After starting the game for the first time with this mod installed, it will generate a JSON configuration file. You will now need to shut down the client and make changes to the file - then restart. The config file is located at /config/mcskyblock.json. Note that presets will override any custom settings (so if you want to play custom, set the preset to Custom) - example:
 ```json
 {
-  "preset": "OneBlock"
+  "preset": "OneBlock",
+  ...
 }
 ```
 
