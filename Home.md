@@ -1,5 +1,6 @@
 ## Welcome to the MCSkyblock wiki!
 
+#### [Starting a Skyblock World](https://github.com/AntMCDev/MCSkyblock/wiki/Starting-a-new-Skyblock-world)
 #### [Configuration](https://github.com/AntMCDev/MCSkyblock/wiki/Configuration)
 #### [Configuring of Sub Islands](https://github.com/AntMCDev/MCSkyblock/wiki/Configuring-Sub-Islands)
 #### [Modded Sub Islands](https://github.com/AntMCDev/MCSkyblock/wiki/Modded-Biome-Sub-Islands)
