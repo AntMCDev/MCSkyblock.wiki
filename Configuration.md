@@ -16,6 +16,7 @@ IS_NETHER_SKYBLOCK:    [true / false] - Generate Nether as a void?
 IS_END_SKYBLOCK:       [true / false] - Generate End as a void?
 GENERATE_MAIN_ISLAND:  [true / false] - Generate player islands?
 MAIN_ISLAND_CHEST:     [true / false] - Start with a bonus chest on the main island. Chest has a lava bucket, ice, sugar cane, a sea pickle, a glow berry and ten obsidian. based on the starting chest from dr trogs skyblock map(4.11.2).
+MAIN_ISLAND_Y:         [-64 >= x >= 128] - Y level of player islands (lowest block)
 MAIN_ISLAND_RADIUS:    [1 >= x >= 10] - Circle-based radius of player islands?
 MAIN_ISLAND_DEPTH:     [1 >= x >= 5]  - Depth of player islands (radius tapers of at a rate of radius--)?
 MAIN_ISLAND_DISTANCE:  [x >= 32]      - The distance at which player islands / biome islands spawn?
